@@ -1,6 +1,8 @@
 # Micro-Zen
 Savings Analytics Dashboard using Microsoft Power BI, designed to provide a comprehensive overview of savings performance, transactions, and account activities.
 
+**Project File Link:** [Click Here](https://drive.google.com/file/d/1tDoai-ke2QmALKM9UKtuTMNlCm2iy_By/view?usp=drive_link)
+
 # Savings Analytics Dashboard (Power BI)
 
 An interactive savings analytics dashboard developed using Microsoft Power BI to analyze savings performance, transaction activities, and account-level insights.
